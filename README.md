@@ -1,2 +1,2 @@
-# visual-novels-formalization
-Formalizations of the visual novels.
+# Visual Novels Formalization
+Formalizations of Visual Novels.

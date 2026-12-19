@@ -1,0 +1,31 @@
+{
+  "sha256": {
+    "SCRIPT.SRC": "e4e7a347187290d267f997c95cfdf8197c0bfdcf0eda25b7e18cd0bc119e16a9",
+    "TEXT.DAT": "208de38edcdc30c1541331a5bf41f69b06a5b8ee85e002417b20778e6f0c3f9a",
+    "POINT.DAT": "d45abb8c6ac811741a614d9f4fba9808a0c8c4a6361f9cf038ac6a6399385c8b",
+    "script.json": "75e76b7f8342bb706d84ce4c52215b8fae743bc7d3bd39c72d1f83778b5155f7"
+  },
+  "records_matched": 40203,
+  "character_count": 629864,
+  "message_codepoints": 747027,
+  "speaker_labels": 186,
+  "records_by_kind": {
+    "named": 30924,
+    "unnamed": 9262,
+    "option": 17
+  },
+  "text_records": 71702,
+  "text_records_used_by_json": 71127,
+  "instructions": 515240,
+  "direct_transfers": 36257,
+  "indirect_transfer_sites": [
+    "0x0005B624",
+    "0x000632C8"
+  ],
+  "point_slots": 4261,
+  "unused_minus_one_slots": 32,
+  "scene_markers": 181,
+  "text_menus": 7,
+  "options": 17,
+  "date_labels": 9
+}

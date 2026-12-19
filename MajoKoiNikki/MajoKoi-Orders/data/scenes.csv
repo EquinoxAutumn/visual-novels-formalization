@@ -1,0 +1,184 @@
+﻿scene,title,block,focus,call_site,first_id,last_id
+PRO_1_01,Opening cue,Opening,ありす / diary,0x00003A80,0,0
+PRO_1_02,School and the tower legend,Opening,ありす / diary,0x00003A88,1,155
+PRO_1_03,A book falls,Opening,ありす / diary,0x00003A90,156,383
+PRO_1_04,The poem and the boy,Opening,ありす / diary,0x00003A98,384,587
+PRO_1_05,A night with 恋,Opening,ありす / diary,0x00003AA0,588,859
+PRO_1_06,Closing the book,Opening,ありす / diary,0x00003AA8,860,892
+PRO_2_01,New pages open,Opening,ありす / diary,0x00003AB0,893,1099
+PRO_2_02,The teacher’s office,Opening,ありす / diary,0x00003AB8,1100,1319
+PRO_3_01,Testing the account,Opening,ありす / diary,0x00003AC0,1320,1565
+PRO_3_02,The summons and 聖,Opening,ありす / diary,0x00003AC8,1566,1826
+PRO_3_03,Walking with 零,Opening,ありす / diary,0x00003AD0,1827,2015
+PRO_3_04,The reader objects,Opening,ありす / diary,0x00003AD8,2016,2329
+PRO_4_01,Another visit to school,Opening,ありす / diary,0x00003AE0,2330,2477
+PRO_4_02,美衣 enters the diary,Opening,ありす / diary,0x00003AE8,2478,2818
+PRO_4_03,The pages stop,Opening,ありす / diary,0x00003AF0,2819,2942
+PRO_5_01,Readers compare notes,Opening,ありす / diary,0x00003AF8,2943,3294
+PRO_5_02,The boy names himself,Opening,ありす / diary,0x00003B00,3295,3744
+PRO_5_03,The search stalls,Opening,ありす / diary,0x00003B08,3745,3898
+PRO_5_04,The dragon at the window,Opening,ありす / diary,0x00003B10,3899,4232
+PRO_5_05,A gentler dream,Opening,ありす / diary,0x00003B18,4233,4297
+PRO2_1_01,Awakening in the forest,R,たくみ • 零,0x00004564,4298,4800
+PRO2_1_02,A place at school,R,たくみ • 零,0x0000456C,4801,5230
+PRO2_1_03,Early morning and the tower,R,たくみ • 零,0x00004574,5231,5418
+PRO2_1_04,School and night,R,たくみ • 零,0x0000457C,5419,5639
+PRO2_1_05,Four inquiries and a book,R,たくみ • 零,0x00004584,5640,6189
+PRO2_1_06,A salon refuge,R,たくみ • 零,0x0000458C,6190,6269
+PRO2_1_07,The boy’s side of the reading,R,たくみ • 零,0x00004594,6270,6730
+PRO2_1_08,Fear of losing self,R,たくみ • 零,0x0000459C,6731,6741
+PRO2_1_09,The office revisited,R,たくみ • 零,0x000045A4,6742,6938
+PRO2_1_10,Kurihara and forgetting,R,たくみ • 零,0x000045AC,6939,7256
+PRO2_1_11,Summons and admission,R,たくみ • 零,0x000045B4,7257,7849
+PRO2_1_12,零 and the name of the king,R,たくみ • 零,0x000045BC,7850,8379
+PRO2_1_13,Missed school,R,たくみ • 零,0x000045C4,8380,8433
+PRO2_1_14,Tower encounter retold,R,たくみ • 零,0x000045CC,8434,9293
+PRO2_1_15,Konron addresses the king,R,たくみ • 零,0x000045D4,9294,9471
+PRO2_2_01,After the encounter,P,たくみ • 零 • カノン,0x00004714,9472,9531
+PRO2_2_02,A new morning,P,たくみ • 零 • カノン,0x0000471C,9532,9717
+PRO2_2_03,A festival proposal,P,たくみ • 零 • カノン,0x00004724,9718,9868
+PRO2_2_04,Preparations,P,たくみ • 零 • カノン,0x0000472C,9869,10047
+PRO2_2_05,Transition cue,P,たくみ • 零 • カノン,0x00004734,0,0
+PRO2_2_06,Festival day,P,たくみ • 零 • カノン,0x0000473C,10048,10388
+PRO2_2_07,After the crowd,P,たくみ • 零 • カノン,0x00004744,10389,10570
+PRO2_2_08,The following morning,P,たくみ • 零 • カノン,0x0000474C,10571,10662
+PRO2_2_09,Poolside round,P,たくみ • 零 • カノン,0x00004754,10663,10931
+PRO2_2_10,Kanon and the investigation,P,たくみ • 零 • カノン,0x0000475C,10932,11476
+PRO2_2_11,A demand for the book,P,たくみ • 零 • カノン,0x00004764,11477,11624
+PRO2_2_12,The first Kanon and 零,P,たくみ • 零 • カノン,0x0000476C,11625,12306
+PRO2_2_13,A gap in the room,P,たくみ • 零 • カノン,0x00004774,12307,12341
+A_1_01,Waking with Baragon,Apr 13,ありす • バラゴン,0x0000368C,12342,12541
+A_1_02,A search after class,Apr 13,ありす • バラゴン,0x00003694,12542,12660
+A_2_01,Preparing to fly,Apr 14,ありす • バラゴン,0x000036C0,12661,12912
+A_3_01,Last night’s diary,Apr 15,ありす • バラゴン,0x00003718,12913,13089
+A_3_02,A story rewritten,Apr 15,ありす • バラゴン,0x00003720,13090,13379
+A_4_01,School and Konron,Apr 16,ありす • バラゴン,0x0000374C,13380,13500
+A_4_02,The desert test,Apr 16,ありす • バラゴン,0x00003754,13501,13709
+A_5_01,A day of rest,Apr 17,ありす • バラゴン,0x000037AC,13710,13849
+A_6_01,Back to work,Apr 18,ありす • バラゴン,0x000037D8,13850,13923
+A_7_01,The inscription,Apr 19,ありす • バラゴン,0x00003830,13924,14167
+A_8_01,Comparison of accounts,Apr 20,ありす • バラゴン,0x00003894,14168,14311
+A_99_01,A scattered trail,Apr 13,ありす • バラゴン,0x0000369C,14312,14331
+A_99_02,Giving stories back,Apr 14,ありす • バラゴン,0x000036C8,14332,14357
+A_99_03,Who is the dragon?,Apr 15,ありす • バラゴン,0x00003728,14358,14371
+A_99_04,A story encroaches,Apr 16,ありす • バラゴン,0x0000375C,14372,14384
+A_99_05,The guide evades,Apr 17,ありす • バラゴン,0x000037B4,14385,14395
+A_99_06,Takumi and forgetting,Apr 18,ありす • バラゴン,0x000037E0,14396,14415
+A_99_07,What remains,Apr 19,ありす • バラゴン,0x00003870,14416,14434
+A_99_08,A forgotten story?,Apr 20,ありす • バラゴン,0x0000389C,14435,14455
+A_9_01,"The pool, accusation and ward",Apr 21,ありす • バラゴン,0x000038EC,14456,14981
+A_9_02,A diary made today,Apr 21,ありす • バラゴン,0x00003918,14982,15008
+T_13_01,The trio argues,F,堀田 • 山田 • 岡田,0x00004F94,15009,15125
+T_13_02,The trio and a diary,F,堀田 • 山田 • 岡田,0x00004F9C,15126,15397
+T_13_03,The trio regroups,F,堀田 • 山田 • 岡田,0x00004FA4,15398,15510
+T_1_01,The Nanno household,Cinderella 1,ありす • たくみ,0x00004354,15511,15677
+T_1_02,School friends,Cinderella 1,ありす • たくみ,0x0000438C,15678,15930
+T_1_03,Cinderella and the family,Cinderella 1,ありす • たくみ,0x00004394,15931,16072
+T_1_04,A coming ball,Cinderella 1,ありす • たくみ,0x0000439C,16073,16230
+T_1_05,Kurihara and preparations,Cinderella 1,ありす • たくみ,0x000043A4,16231,16349
+T_1_06,The ball,Cinderella 1,ありす • たくみ,0x000043AC,16350,16717
+T_1_07,A letter and a meeting,Cinderella 2,ありす • たくみ,0x000043E4,16718,17012
+T_1_08,An uneasy household,Cinderella 2,ありす • たくみ,0x000043EC,17013,17139
+T_1_09,Setting out together,Cinderella 2,ありす • たくみ,0x000043F4,17140,17368
+T_1_10,A shared morning,Cinderella 2,ありす • たくみ,0x000043FC,17369,17684
+T_1_11,The prince and classmates,Cinderella 2,ありす • たくみ,0x00004404,17685,17825
+T_1_12,What stories promise,Cinderella 2,ありす • たくみ,0x0000440C,17826,18028
+T_1_13,The shopping street,Cinderella 3,ありす • たくみ,0x00004444,18029,18303
+T_1_14,The fire,Cinderella 3,ありす • たくみ,0x0000444C,18304,18439
+T_1_15,Searching for the prince,Cinderella 3,ありす • たくみ,0x00004454,18440,18655
+T_1_16,The storyteller’s part,Cinderella 3,ありす • たくみ,0x0000445C,18656,18719
+T_1_17,Another morning,Cinderella 3,ありす • たくみ,0x00004464,18720,18796
+T_1_18,A story about the town,Cinderella 3,ありす • たくみ,0x0000446C,18797,18971
+T_1_19,A puppy joins them,Cinderella 3,ありす • たくみ,0x00004474,18972,19065
+T_1_20,Calling each other lovers,Cinderella 4,ありす • たくみ,0x000044AC,19066,19331
+T_1_21,Backstage stories,Cinderella 4,ありす • たくみ,0x000044B4,19332,19608
+T_1_22,The couple grows closer,Cinderella 4,ありす • たくみ,0x000044BC,19609,20331
+T_1_23,Rumours in town,Cinderella 4,ありす • たくみ,0x000044C4,20332,20386
+T_1_24,The prince’s role,Cinderella 4,ありす • たくみ,0x000044CC,20387,20642
+T_1_25,A story can end,Cinderella 4,ありす • たくみ,0x000044D4,20643,20690
+T_1_26,The couple together,Cinderella 4,ありす • たくみ,0x000044DC,20691,21082
+T_1_27,Two local variants,Cinderella 4,ありす • たくみ,0x000044E4,21083,21384
+T_1_28,The rich boy’s shop,Cinderella 4,ありす • たくみ,0x000044EC,21385,21719
+T_1_29,What the tale means,Cinderella 4,ありす • たくみ,0x000044F4,21720,21751
+T_1_30,The parents and the prince,Cinderella 4,ありす • たくみ,0x000044FC,21752,21950
+T_4_01,An unlikely request,H,聖 • たくみ,0x0000480C,21951,22148
+T_4_02,Recruiting others,H,聖 • たくみ,0x00004814,22149,22247
+T_4_03,The gathering,H,聖 • たくみ,0x0000481C,22248,22535
+T_4_04,The morning after,H,聖 • たくみ,0x00004824,22536,22675
+T_4_05,A new unease,H,聖 • たくみ,0x0000482C,22676,22845
+T_4_06,An encounter,H,聖 • たくみ,0x00004834,22846,23104
+T_4_07,An unexpected reaction,H,聖 • たくみ,0x0000483C,23105,23342
+T_4_08,Something overheard,H,聖 • たくみ,0x00004844,23343,23609
+T_4_09,A night together,H,聖 • たくみ,0x0000484C,23610,24227
+T_4_10,The next day,H,聖 • たくみ,0x00004854,24228,24484
+T_4_11,Earliest memories,H,聖 • たくみ,0x0000485C,24485,25109
+T_4_12,A private morning,H,聖 • たくみ,0x00004864,25110,25430
+T_4_13,Days later,H,聖 • たくみ,0x0000486C,25431,25622
+T_4_14,A lingering question,H,聖 • たくみ,0x00004874,25623,25941
+T_4_15,A short interlude,H,聖 • たくみ,0x0000487C,25942,26031
+T_4_16,The found child,H,聖 • たくみ,0x00004884,26032,26482
+T_4_17,What 聖 saw,H,聖 • たくみ,0x0000488C,26483,26650
+T_4_18,The visitor identified,H,聖 • たくみ,0x00004894,26651,26978
+T_4_19,Seeking her mother,H,聖 • たくみ,0x0000489C,26979,27139
+T_4_20,Mother and child,H,聖 • たくみ,0x000048A4,27140,27498
+T_4_21,A fading presence,H,聖 • たくみ,0x000048AC,27499,27617
+J_12_01,A meeting and nested episode,L,たくみ • 恋,0x00004E8C,27618,27754
+J_12_02,Terms of a story,L,たくみ • 恋,0x00004E94,27755,27838
+J_12_03,A night in town,L,たくみ • 恋,0x00004E9C,27839,27950
+J_12_04,Taking up the camera,L,たくみ • 恋,0x00004EA4,27951,28100
+J_12_05,Editing the film,L,たくみ • 恋,0x00004EAC,28101,28223
+J_12_06,A possible future,L,たくみ • 恋,0x00004EB4,28224,28248
+J_12_07,A scene inside the first meeting,L,たくみ • 恋,0x0033D1FC,28249,28474
+J_2_01,Midnight appointment and the hospital,Convergence,たくみ • 零,0x00003920,28475,29026
+J_3_01,An archive inside a diary,S,カノン → 歌音,0x00004CA4,29027,29168
+J_3_02,The nature of a story,S,カノン → 歌音,0x00004CAC,29169,29250
+J_3_03,An undertaking for the village,S,カノン → 歌音,0x00004CB4,29251,29720
+J_3_04,Learning and love,S,カノン → 歌音,0x00004CBC,29721,29962
+J_3_05,A lost expectation and a school,S,カノン → 歌音,0x00004CC4,29963,30163
+J_5_01,First impressions,M,美衣 • たくみ,0x0000498C,30164,30221
+J_5_02,Caught in the rain,M,美衣 • たくみ,0x00004994,30222,30343
+J_5_03,Introduction at the shop,M,美衣 • たくみ,0x0000499C,30344,30528
+J_5_04,Starting work,M,美衣 • たくみ,0x000049A4,30529,30666
+J_5_05,Days at the counter,M,美衣 • たくみ,0x000049AC,30667,30848
+J_5_06,Going to work,M,美衣 • たくみ,0x000049B4,30849,31112
+J_5_07,Growing closer,M,美衣 • たくみ,0x000049BC,31113,31294
+J_5_08,A friend’s questions,M,美衣 • たくみ,0x000049C4,31295,31426
+J_5_09,A relationship begins,M,美衣 • たくみ,0x000049CC,31427,31664
+J_5_10,Sharing the news,M,美衣 • たくみ,0x000049D4,31665,31881
+J_5_11,The distance grows,M,美衣 • たくみ,0x000049DC,31882,32044
+J_5_12,Back in class,M,美衣 • たくみ,0x000049E4,32045,32283
+J_5_13,A day together,M,美衣 • たくみ,0x000049EC,32284,32898
+J_5_14,A mistaken glimpse,M,美衣 • たくみ,0x000049F4,32899,33129
+J_5_15,The following day,M,美衣 • たくみ,0x000049FC,33130,33683
+J_5_16,Debut and a missing person,M,美衣 • たくみ,0x00004A04,33684,33927
+J_6_01,Exile and the desert,D,たくみ • 崑崙,0x00004AE4,33928,34231
+J_6_02,One year later,D,たくみ • 崑崙,0x00004B4C,34232,34649
+J_6_03,Reorientation,D,たくみ • 崑崙,0x00004B54,34650,34785
+J_6_04,Another salon,D,たくみ • 崑崙,0x00004B5C,34786,35332
+J_6_05,Questions of intimacy,D,たくみ • 崑崙,0x00004B64,35333,35412
+J_6_06,Life with Konron,D,たくみ • 崑崙,0x00004B6C,35413,35786
+J_6_07,The next morning,D,たくみ • 崑崙,0x00004B74,35787,36040
+J_6_08,A day away,D,たくみ • 崑崙,0x00004B7C,36041,36295
+J_6_09,Plans for the shop,D,たくみ • 崑崙,0x00004B84,36296,36551
+J_6_10,Music and recollection,D,たくみ • 崑崙,0x00004B8C,36552,36656
+J_6_11,The dance,D,たくみ • 崑崙,0x00004B94,36657,36694
+J_6_12,After the performance,D,たくみ • 崑崙,0x00004B9C,36695,36933
+J_6_13,The makers of the diary,D,たくみ • 崑崙,0x00004BA4,36934,37172
+J_6_14,A borrowed life and the window,D,たくみ • 崑崙,0x00004C0C,37173,37443
+J_8_01,School and the teacher,K,たくみ • 梢,0x00004D74,37444,37539
+J_8_02,An evening encounter,K,たくみ • 梢,0x00004D7C,37540,37678
+J_8_03,The gap in memory,K,たくみ • 梢,0x00004D84,37679,38038
+J_8_04,After work,K,たくみ • 梢,0x00004D8C,38039,38201
+J_8_05,A new boundary,K,たくみ • 梢,0x00004D94,38202,38486
+J_8_06,Hakamada appears,K,たくみ • 梢,0x00004D9C,38487,38601
+J_8_07,An intervention,K,たくみ • 梢,0x00004DA4,38602,38761
+J_8_08,A difficult student,K,たくみ • 梢,0x00004DAC,38762,38797
+ED_1_01,A shared life remembered,First ending,ありす • たくみ,0x00003928,38798,39515
+ED_2_01,The remaining reader,Reopening,ジャバウォック • 零,0x000039C8,39516,39772
+ED_3_01,A promise left behind,Recall,アリス • 崑崙,0x00439294,39773,39792
+ED_3_02,The bargain,Recall,アリス • 崑崙,0x00153F6C,39793,39860
+ED_3_03,Interference,Recall,アリス • 崑崙,0x003E362C,39861,39916
+ED_3_04,The clues were deliberate,Recall,アリス • 崑崙,0x001CF2BC,39917,39946
+ED_4_01,The reader and the gears,Finale,ジャバウォック • アリス,0x00003A38,39947,40187
+X1,Crossing the night sea,First ending,ありす • たくみ,0x0048F9C4,40188,40193
+X2,The invitation to tell,Finale,ジャバウォック • アリス,0x0048F9D4,40194,40203

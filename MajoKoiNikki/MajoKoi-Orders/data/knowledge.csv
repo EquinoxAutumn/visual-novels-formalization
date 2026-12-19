@@ -1,0 +1,119 @@
+﻿id,first_json,last_json,scene,event,holder,topic,status,reading,first_step,replay_step,min_first_step,max_first_step
+K001,99,106,PRO_1_02,36,Nanno,Konron,clue,The roll call supplies 藤田崑崙’s name and marks her absence.,2,,2,2
+K002,278,306,PRO_1_03,36,Nanno,Diary,witness,"She catches the book, identifies a diary and hides it. Her companions are not automatically readers.",3,,3,3
+K003,421,439,PRO_1_04,36,Nanno,King,clue,The poem supplies the name Jabberwock before the first-person boy appears.,4,,4,4
+K004,842,842,PRO_1_05,36,Player,King,clue,恋 uses the boy’s given name. The displayed speaker label is still 少年.,5,,5,5
+K005,1013,1013,PRO_2_01,37,Nanno,Diary,recall,Yesterday’s find connects the reading sessions.,7,,7,7
+K006,1090,1099,PRO_2_01,37,Nanno,Diary,witness,A previously inaccessible page opens. A pause in the text need not be the end of the book.,7,,7,7
+K007,1404,1420,PRO_3_01,38,Nanno,Diary,hypothesis,A familiar setting makes a local author plausible. The person writing the book remains uncertain.,9,,9,9
+K008,1566,1567,PRO_3_02,38,Nanno,King,clue,The summons supplies 桜井たくみ in full. Knowing a name does not identify the dragon.,10,,10,10
+K009,1646,1654,PRO_3_02,38,Nanno,Diary,clue,The tower and the book on the page overlap her own experience.,10,,10,10
+K010,1665,1670,PRO_3_02,38,Nanno,Dates,hypothesis,She notes the absence of written dates and guesses last spring from cherry trees.,10,,10,10
+K011,1818,1818,PRO_3_02,22,Player,King,report,The boy names himself in the diary. His reader’s relationship to him is still hidden.,10,,10,10
+K012,2317,2327,PRO_3_04,38,Nanno,Diary,doubt,She doubts the diary’s reality even as it intrudes on daily life.,12,,12,12
+K013,2929,2942,PRO_4_03,39,Nanno,Forgetting,doubt,The pages stop. The acquaintances she asks do not know him.,15,,15,15
+K014,3045,3050,PRO_5_01,40,Nanno,Diary,witness,She takes out the volume during her investigation.,16,,16,16
+K015,3229,3244,PRO_5_01,40,聖,Diary,witness,The group passes the diary to 周防. Access now extends beyond the original reader.,16,,16,16
+K016,3570,3584,PRO_5_02,40,零,Forgetting,denial,零 disputes the portrayal. It cannot yet be assumed that she remembers the diary events.,17,,17,17
+K017,3701,3702,PRO_5_02,22,零,King,report,Inside the recorded encounter the boy calls himself Jabberwock. This is an earlier 零 than the one questioning the book.,17,,17,17
+K018,3745,3746,PRO_5_03,40,Nanno,King,clue,The reader repeats the newly encountered name as the text breaks off.,18,,18,18
+K019,3934,3934,PRO_5_04,40,Nanno,Identity,question,She notices her own absence from the diary’s cast.,19,,19,19
+K020,3993,4006,PRO_5_04,40,Nanno,King,report,Konron’s warning connects the boy with danger. Her motive remains withheld.,19,,19,19
+K021,4091,4107,PRO_5_04,41,Nanno,Dragon,report,The visitor introduces himself as Baragon. She has a name and appearance.,19,,19,19
+K022,4118,4125,PRO_5_04,41,Nanno,Diary,report,Baragon describes a magic book made to defy the world’s order.,19,,19,19
+K023,4196,4197,PRO_5_04,41,Nanno,King,recognition,She connects her new target Jabberwock with the diary boy.,19,,19,19
+K024,12364,12373,A_1_01,42,Nanno,Dragon,recall,The morning encounter rules out a simple dream for her.,21,1,21,21
+K025,12431,12431,A_1_01,42,Nanno,Dragon,belief,She believes other people cannot see her guide.,21,1,21,21
+K026,14313,14331,A_99_01,42,Nanno,Diary,report,Baragon proposes tracing Jabberwock through scattered material.,23,3,23,23
+K027,14343,14350,A_99_02,43,Nanno,Forgetting,report,The stories were forgotten. Reading them is presented as an act of return.,33,13,33,33
+K047,5708,5714,PRO2_1_05,21,Takumi,Diary,report,Kanon and 零 name the magic book and locate a possible trace.,38,18,38,108
+K048,6033,6045,PRO2_1_05,21,Takumi,Diary,report,Kurihara acknowledges knowing the book. Takumi recognizes his own interest in its name.,38,18,38,108
+K049,6156,6173,PRO2_1_05,21,Takumi,King,clue,He reads of a king whose traces disappear. Self-identification is still developing.,38,18,38,108
+K050,6738,6741,PRO2_1_08,22,Takumi,King,doubt,He fears the magician’s encroachment on his identity.,41,21,41,111
+K051,7067,7078,PRO2_1_10,22,Takumi,Forgetting,report,"Kurihara proposes that reality adjusts around an illusion. This is an explanation by a character, not a universal axiom.",43,23,43,113
+K052,7294,7294,PRO2_1_11,22,零,Diary,report,Takumi admits possessing the diary in this telling.,44,24,44,114
+K053,9117,9118,PRO2_1_14,22,零,King,report,The named speaker repeats the diary boy’s declaration. Compare 3701. Count one report with two presentations.,47,27,47,117
+K054,9396,9401,PRO2_1_15,23,Takumi,King,doubt,Konron’s address confronts him with the difference between his two names.,48,28,48,118
+K062,15584,15589,T_1_01,11,Player,Family,report,Young Nanno describes the original household and stepfamily. The repeated school names can now mislead a returning reader.,49,30,49,55
+K028,13365,13379,A_3_02,44,Nanno,Editing,hypothesis,She asks why someone might need magic to deny an unbearable reality.,56,37,56,62
+K070,27663,27667,J_12_01,26,恋,Forgetting,doubt,She notices that film and remembered experience can blur.,58,39,24,126
+K071,28162,28165,J_12_05,26,恋,Editing,report,Takumi explicitly explains how editing makes a story out of a documentary.,64,45,30,132
+K029,13573,13599,A_4_02,45,Nanno,Konron,report,Konron offers her own diary and challenges Nanno to choose reality or illusion.,67,48,64,73
+K030,13609,13618,A_4_02,45,Nanno,Kingdom,witness,The desert becomes an experience before its historical explanation is available.,67,48,64,73
+K065,24563,24586,T_4_11,27,聖,Name,recall,An early childhood memory resurfaces.,79,60,44,110
+K066,26823,26837,T_4_18,27,聖,Name,report,Takumi identifies the visitor as her mother.,86,67,51,117
+K067,27151,27158,T_4_20,27,聖,Name,clue,The remembered address あっちゃん is inconsistent with an obvious nickname for 聖. Its importance is delayed.,88,69,53,119
+K068,27452,27492,T_4_20,27,聖,Name,clue,Her mother repeats the private name during the reunion. No full written name is supplied here.,88,69,53,119
+K069,27599,27617,T_4_21,27,Player,Forgetting,clue,A lost referent and a felt presence coexist at the end of the church strand.,89,70,54,120
+K031,14387,14395,A_99_05,46,Nanno,Dragon,question,She asks whether the guide already knows whom they seek.,97,78,89,98
+K072,29038,29038,J_3_01,24,Takumi,Forgetting,loss,Visiting the archive does not mean his memory has returned.,98,79,58,129
+K073,29068,29085,J_3_01,24,Takumi,Kanon,report,Kanon introduces 歌音’s account and notices the parallel between two forest encounters.,98,79,58,129
+K074,30036,30046,J_3_05,09,Jabberwock,Kanon,report,"In the earlier story, the anticipated pregnancy is described as false.",102,83,62,133
+K075,30157,30163,J_3_05,09,Player,Kanon,decision,歌音’s project for the town survives their separation.,102,83,62,133
+K032,14398,14412,A_99_06,47,Nanno,King,recognition,She equates Jabberwock with Sakurai and describes the cycle of encounters and forgetting.,104,85,99,104
+K076,33794,33804,J_5_16,29,美衣,Forgetting,clue,Her own diary seems to be missing someone. A private diary cannot be treated as a complete record.,120,101,49,120
+K077,33879,33883,J_5_16,29,美衣,Forgetting,question,She asks for Takumi by name. This alone does not establish permanent recovery.,120,101,49,120
+K033,14044,14046,A_7_01,48,Nanno,Queen,clue,The inscription promises to collect Alices and is signed Alice. It does not identify the writer as the queen.,128,109,123,128
+K034,14133,14140,A_7_01,48,零,Forgetting,question,The tower account sounds familiar. She asks whose memory it was.,129,111,124,129
+K061,15032,15032,T_13_01,28,Player,Dates,clue,"The trio recalls the gathering associated with 周防, supporting the H-before-F link for that incident.",131,113,64,131
+K035,14230,14253,A_8_01,49,美衣,King,doubt,She can repeat the double name but still questions the diary’s premise.,134,116,134,134
+K036,14452,14453,A_99_08,49,Nanno,Forgetting,hypothesis,She wonders whether the boy is a story she herself forgot.,135,117,135,135
+K055,11048,11061,PRO2_2_10,30,Player,King,report,Kanon describes the magician king and the danger of his book.,145,127,145,145
+K056,11625,11639,PRO2_2_12,31,Takumi,Kanon,report,The explanation separates the first Kanon’s intervention from the current bearer.,147,129,147,147
+K057,11877,11877,PRO2_2_12,31,Takumi,Konron,report,Konron claims she made the book. A later passage adds a collaborator.,147,129,147,147
+K058,12152,12159,PRO2_2_12,31,Player,Kanon,recognition,歌音 identifies herself as the first. Do not equate every カノン label with the same mind.,147,129,147,147
+K059,12240,12269,PRO2_2_12,31,Takumi,Sacrifice,decision,He accepts the cost of sustaining 零 and sees himself fade.,147,129,147,147
+K060,12310,12318,PRO2_2_13,32,カノン / 零,Forgetting,loss,Both feel a third person’s absence without being able to identify him.,148,130,148,148
+K063,21773,21794,T_1_30,15,Young Nanno,Family,confirmation,The prince confirms her reading of the rich boy and identifies the other pair as her parents.,160,142,160,160
+K064,21930,21936,T_1_30,15,Young Nanno,Marriage,decision,He proposes that the two stop repeating her parents’ story and reach their own ending.,160,142,160,160
+K037,14462,14463,A_9_01,50,Nanno,Dates,recall,She recalls a magical battle and her own continuing diary from the previous night.,161,143,161,161
+K038,14626,14626,A_9_01,50,Nanno,Dragon,clue,She notices behavioral similarities between the guide and Sakurai.,161,143,161,161
+K039,14717,14726,A_9_01,50,Nanno,Diary,hypothesis,A familiar reaction recalls Kurihara. Her confidence in the diary increases.,161,143,161,161
+K040,14733,14747,A_9_01,50,零 / カノン,Letters,witness,The letters are private. Nanno has no automatic access to their contents.,161,143,161,161
+K041,14874,14890,A_9_01,51,Nanno,Age,report,An angry remark calls her an old woman. She struggles to process it.,161,143,161,161
+K042,14900,14913,A_9_01,51,Player,Age,clue,Ward staff discuss her collapse and the visitor they call a grandson. Their label is a viewpoint.,161,143,161,161
+K043,14934,14936,A_9_01,53,Nanno,Age,recognition,She can now describe herself as elderly and attending school under a mistaken belief.,161,143,161,161
+K044,14975,14978,A_9_01,53,Nanno,Dates,report,Baragon dates the tower sacrifice a year earlier and the return to this spring.,161,143,161,161
+K045,14990,14992,A_9_02,54,Nanno,Forgetting,recognition,She knows she has forgotten. She explicitly distinguishes that knowledge from recovering the memories.,162,144,162,162
+K046,14997,15006,A_9_02,54,Nanno,Letters,report,She learns of the other letters and that a newly composed diary covers today’s meeting.,162,144,162,162
+K078,34073,34076,J_6_01,04,Player,Queen,clue,"The desert tale gives the name アリス to a defender of the king, before ED_4 specifies her relationship.",164,147,164,164
+K079,34254,34264,J_6_02,33,Takumi,Dates,confirmation,Konron corrects sleep to disappearance and gives a year. He recalls the confrontation but still lacks the original cause of amnesia.,165,148,165,165
+K080,37158,37170,J_6_13,34,Takumi,Queen,report,Konron explicitly names herself and アリス as the diary’s makers.,176,159,176,176
+K081,37261,37272,J_6_14,35,Takumi,Marriage,recall,The returned pages restore decades with Nanno. Konron admits borrowing that role.,177,,177,177
+K082,37289,37303,J_6_14,35,Takumi,Konron,report,"Konron explains the second salon, her hope, and the reset she proposed.",177,,177,177
+K083,37420,37443,J_6_14,41,Player,Dragon,cross-view,"The narrator sees an old woman, enters and gives the Baragon introduction. Compare 4092–4107. This puts the player ahead of her explicit confirmation.",177,,177,177
+K084,28482,28504,J_2_01,52,零,Forgetting,recall,At midnight she recalls Takumi’s disappearance and both women forgetting him.,178,,178,178
+K085,28844,28849,J_2_01,52,零,Kanon,hypothesis,She wonders whether she is the child that could not be born. The conjecture stays a conjecture.,178,,178,178
+K086,28900,28905,J_2_01,52,零,Marriage,report,Takumi tells 零 he has chosen to reach the end with Nanno.,178,,178,178
+K087,28981,28991,J_2_01,52,Takumi,Age,report,零 tells him Nanno is in hospital. He says they have spent the past days looking for lost diaries.,178,,178,178
+K088,29017,29026,J_2_01,53,Player,Dragon,confirmation,The speaker tag is たくみ while the woman sees a dragon. This repeats the hospital exchange from the other side.,178,,178,178
+K089,38813,38818,ED_1_01,55,Nanno,Marriage,recall,She says she has remembered Takumi and no longer needs the diary to tell her their life.,179,,179,179
+K090,38999,39004,ED_1_01,17,Takumi,Age,loss,"In the retrospective, she fails to recognize him and wants to attend school despite graduation.",179,,179,179
+K091,39030,39042,ED_1_01,17,Player,Friends,report,The old friends’ names and the role accepted by the two students explain the school-day illusion.,179,,179,179
+K092,39070,39073,ED_1_01,17,Player,Age,report,Takumi explicitly identifies unequal aging as a strain. Her feelings are his inference.,179,,179,179
+K093,39083,39091,ED_1_01,17,Player,Age,hypothesis,The nurses suggest public events and a revived uniform as triggers. They do not settle causation.,179,,179,179
+K094,39213,39230,ED_1_01,18,Takumi,Forgetting,decision,He accepts the restart proposed by Konron. This later disclosure explains the earlier forest opening.,179,,179,179
+K095,39288,39292,ED_1_01,56,Nanno,Dragon,confirmation,She asks whether the dragon is Takumi and receives a direct yes.,179,,179,179
+K096,39327,39342,ED_1_01,56,Nanno,Friends,confirmation,She distinguishes the present companions from the remembered pair and learns 高津早苗 and 蓬田治子.,179,,179,179
+K097,39406,39409,ED_1_01,57,Nanno,Forgetting,doubt,"She explicitly cannot order rejection, losing the diary’s power and forgetting.",179,,179,179
+K098,39511,39515,ED_1_01,58,Player,Age,report,Staff see two sleepers. Their description does not settle the metaphysical ending.,181,,181,181
+K099,39545,39558,ED_2_01,60,Jabberwock,Queen,clue,A remaining cry gives him reason to reread.,182,,182,182
+K100,39628,39635,ED_2_01,60,零,Editing,report,He distinguishes Konron’s ownership from another person’s control of the diary.,182,,182,182
+K101,39676,39684,ED_2_01,61,零 / Jabberwock,Name,confirmation,"The record reads 周防有朱, pronounced Arisu. The visible 聖 label and the recorded name diverge.",182,,182,182
+K102,39690,39705,ED_2_01,61,Jabberwock,Editing,hypothesis,He links the nickname to an editor collecting Alices. He explicitly calls this a hypothesis.,182,,182,182
+K103,39734,39747,ED_2_01,61,零,Editing,report,He proposes that the reader could edit the narrator’s account without his awareness.,182,,182,182
+K105,39804,39818,ED_3_02,05,Player,Queen,report,The queen volunteers as the isolated reader. This is the earliest of the four inserts in a full fresh replay.,,29,,
+K106,39820,39828,ED_3_02,05,崑崙,Forgetting,request,The queen asks that the king forget her. Separate this early request from the later plan to sever his memories of Nanno.,,29,,
+K107,39847,39855,ED_3_02,05,崑崙,Name,report,アリス requests other lovers called Alice whose name only she knows.,,29,,
+K111,39925,39942,ED_3_04,59,Player,Editing,confirmation,Konron acknowledges planting clues to the queen’s existence. The queen is rereading after the ending.,,110,,
+K108,39863,39872,ED_3_03,19,Player,Queen,report,アリス objects to a shared ending with 南乃ありす. The two names refer to distinct positions.,,146,,
+K109,39878,39884,ED_3_03,19,Player,Forgetting,plan,The queen proposes that Nanno and Jabberwock forget one another. Her proposed outcome is distinct from the events that actually follow.,,146,,
+K110,39899,39916,ED_3_03,19,崑崙,Konron,report,The queen offers her a period of otherwise impossible time with the king.,,146,,
+K104,39773,39792,ED_3_01,02,Player,Queen,report,A hidden fragment gives アリス’s wish to preserve a vanished promise.,,160,,
+K112,39953,39959,ED_4_01,62,零,Queen,report,Jabberwock says this Alice is different from the one they know.,,161,,
+K113,39975,39979,ED_4_01,62,Jabberwock,Queen,recall,He explicitly recovers the reader’s identity as his queen. The player could have seen her bargain earlier.,,161,,
+K114,39998,40003,ED_4_01,01,零,Queen,report,"He explains the neighboring princess, the ball and the marriage.",,161,,
+K115,40055,40060,ED_4_01,63,Player,Forgetting,claim,"Konron attributes both memory losses to アリス. This is testimony about agency, not a complete causal ordering.",,161,,
+K116,40097,40109,ED_4_01,63,Player,Editing,dispute,The queen claims participation through the lovers. The king insists each acted as herself. Retain both readings.,,161,,
+K117,40163,40187,ED_4_01,64,Player,Kingdom,witness,The queen reinterprets the old tower demand as two gears. The king’s answer distinguishes enduring the pain from renewed romantic love.,,161,,
+K118,40194,40203,X2,64,Player,Editing,report,The closing voice invites an unnamed listener to begin telling a story. The addressee is not fixed here.,,162,,

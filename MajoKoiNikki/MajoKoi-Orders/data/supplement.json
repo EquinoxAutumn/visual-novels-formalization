@@ -1,0 +1,57 @@
+[
+  {
+    "kind": "title",
+    "scene": "PRO_1_04",
+    "after_json_id": 421,
+    "src_offset": "0x0007B858",
+    "syscall": "0x20014",
+    "text_id": 1071,
+    "text_offset": "0x00006C31",
+    "name": null,
+    "message": "『ジャバウォックの詩』"
+  },
+  {
+    "kind": "title",
+    "scene": "PRO2_1_14",
+    "after_json_id": 9109,
+    "src_offset": "0x0014B6A4",
+    "syscall": "0x20014",
+    "text_id": 16467,
+    "text_offset": "0x00067BE6",
+    "name": null,
+    "message": "『ジャバウォックの詩』"
+  },
+  {
+    "kind": "combined_variant",
+    "scene": "J_5_05",
+    "after_json_id": 30750,
+    "src_offset": "0x0038B764",
+    "syscall": "0x20014",
+    "text_id": 54625,
+    "text_offset": "0x00171E66",
+    "name": "美衣",
+    "message": "「えっ…………ええぇ～～っ！？」"
+  },
+  {
+    "kind": "additional_line_candidate",
+    "scene": "J_6_06",
+    "after_json_id": 35568,
+    "src_offset": "0x0040B8C0",
+    "syscall": "0x20010",
+    "text_id": 63324,
+    "text_offset": "0x001B3ED1",
+    "name": "崑崙",
+    "message": "<s38>「お前が言わせたんだっ」</s>"
+  },
+  {
+    "kind": "combined_variant",
+    "scene": "ED_2_01",
+    "after_json_id": 39615,
+    "src_offset": "0x004761BC",
+    "syscall": "0x20014",
+    "text_id": 70550,
+    "text_offset": "0x001E4C7C",
+    "name": "零",
+    "message": "「そ、それってどういう意味よ……なによ、いきなりそんなこと言ったって、私は騙されないんだから」"
+  }
+]

@@ -1,0 +1,65 @@
+﻿event,layer,status,predecessor_ids,evidence,scene,title,interpretation
+01,Kingdom,report,,39998-40008,ED_4_01,The marriage,"Jabberwock recalls meeting a neighboring princess at a ball and marrying her the following month. This is アリス, the future reader."
+02,Kingdom,report,01,39773-39792,ED_3_01,A promise slips away,"アリス remembers the king promising forever, then ceasing to visit. Her wish to hold him in a diary precedes the bargain. Its position within the reign is open."
+03,Kingdom,depiction,,33928-33997,J_6_01,The tower project and exile,The king wants an eternal clock tower. His resources and support run out. The tale never dates the marriage against his accession.
+04,Kingdom,depiction,"03,01",33998-34111,J_6_01,The desert crossing,"The exiles walk toward a promised oasis. アリス defends the king, then collapses. The eastern cherry trees enter the story as a promise."
+05,Kingdom,inference,"02,04",39793-39860,ED_3_02,The reader’s bargain,"During the crisis アリス asks 崑崙 to preserve the travelers in a story. She accepts solitude, asks the king to forget her and proposes other lovers named Alice. The instant relative to the king’s own vow is uncertain."
+06,Kingdom,depiction,04,34112-34231,J_6_01,The storyteller’s vow,A dancer offers the king a way to keep his story going. The scene cuts from the desert to a boy with the diary among cherry trees. Compare 37158–37170 for joint authorship.
+07,Founding,inference,"05,06",29068-29250,J_3_01,The earlier forest encounter,The school’s founding account gives 歌音 the discovery of a stranger in the forest. The framing conversation with カノン belongs much later. A third-person account mediates this past.
+08,Founding,depiction,07,29251-29962,J_3_03,A village and a school,歌音 and Jabberwock build an audience for a shared undertaking. The tale makes education part of the community’s future.
+09,Founding,report,08,29963-30163,J_3_05,Two futures diverge,The expected child proves to be a false pregnancy. Their approaches to protecting the community divide. 歌音 commits to the school and town. Compare 零’s speculation at 28844–28849.
+10,Shared life,report,09,21789-21836,T_1_30,The previous generation,Takumi identifies the couple from the bedtime story as Nanno’s parents. He is the rejected wealthy boy. The account is retrospective.
+11,Shared life,depiction,10,15584-15608,T_1_01,The salon changes hands,"Nanno recalls losing her mother and father. She lives with her stepfamily. This is the young ありす of Cinderella, long before the ward."
+12,Shared life,depiction,11,16070-16717,T_1_03,Cinderella I,"Preparations, Kurihara’s intervention and the ball bring Nanno into the prince’s orbit. The program places this reading after April 14’s selection."
+13,Shared life,depiction,12,16718-18028,T_1_07,Cinderella II,"The letter, the prince and school encounters continue the young pair’s story. Its presentation follows April 16."
+14,Shared life,depiction,13,18029-19065,T_1_13,Cinderella III,"The shopping street, a fire and the aftermath draw the two closer. The third installment follows April 18."
+15,Shared life,depiction,14,19066-21950,T_1_20,Cinderella IV,The couple live together. The family story is decoded and Takumi wants a shared ending of their own. The last installment follows April 20.
+16,Shared life,report,15,38815-38995,ED_1_01,Decades together,ED_1 steps backward. Nanno ages and their family life changes. Takumi remains young. See 37263–37272 and 39070–39073. No exact calendar year is established.
+17,Shared life,report,16,38996-39096,ED_1_01,A return to school in memory,She calls two students by old friends’ names. Adults help accommodate her school routine. The nurses suggest possible triggers. The order of rejection and forgetting remains open at 39406–39409.
+18,Shared life,report,17,39145-39230,ED_1_01,A deliberate restart,"Takumi arranges care, then accepts Konron’s offer to forget and begin again. Compare 37295–37303 and the competing attribution at 40055–40060."
+19,Intervention,inference,16,39861-39916,ED_3_03,A rival intervention,アリス plans for Nanno and the king to forget each other and offers Konron time with him. This helps explain the substitute life. It does not fix the exact instant of either memory loss.
+20,Earlier spring,depiction,18,4298-4800,PRO2_1_01,The second forest opening,"Takumi wakes without his history and encounters カノン. ED_1 repeats 4298–4315 at 39231–39248. This is a reset, distinct from 歌音’s old account."
+21,Earlier spring,depiction,20,5640-6189,PRO2_1_05,The search for the book,The investigation leads through Kurihara to the salon and diary. Takumi reads about a king before recognizing himself.
+22,Earlier spring,depiction,21,6190-9293,PRO2_1_06,The boy behind the excerpts,"Takumi’s side of the teacher, 恋, 零, 聖 and 美衣 encounters restores missing context. The excerpts read later in PRO echo this material."
+23,Earlier spring,depiction,22,9294-9471,PRO2_1_15,Konron addresses the king,The boy and king identities come into contact. The optional ED_3_02 insert depicts another era.
+24,Diary strands,inference,20,29027-29085,J_3_01,The modern archive visit,"Kanon introduces the founding text to the amnesiac boy. The menu requires R before S. That rule dates the reading, not the founding."
+25,Diary strands,open,20,37444-38797,J_8_01,梢 and forgetting,The teacher’s account includes a gap attributed by Takumi to himself at 37753. Its exact position among the other meetings is unestablished.
+26,Diary strands,open,20,27618-28248,J_12_01,恋 and the camera,The filmmaker’s story distinguishes record from edit. The nested 28249–28474 episode is called after 27732. The possible future in 28224–28248 has separate status.
+27,Diary strands,open,20,21951-27617,T_4_01,"聖, the child and the mother",The church story moves from a gathering to a reunion. The mother uses あっちゃん. A later document gives that name new significance. The ending shows loss of recall.
+28,Diary strands,inference,27,15009-15510,T_13_01,A follow-up with the trio,"The opening recalls 周防’s gathering at 15032. H unlocks F. The reference orders the gathering before this strand, not every moment of H before F."
+29,Diary strands,open,20,30164-33927,J_5_01,"美衣, work and the stage","Work, courtship and a debut lead to a gap in a personal diary. Shared festival material overlaps the 零 account. Its coda need not precede every other diary."
+30,Earlier spring,depiction,23,9472-11599,PRO2_2_01,Festival and confrontation,The festival gives way to the clock-house conflict. The pool gathering becomes a reference for a later invitation. See 14514.
+31,Earlier spring,depiction,30,11600-12306,PRO2_2_11,The cost of preserving 零,The first 歌音 is identified. Takumi expends his power to sustain 零 and fades. 34261–34263 later compress these events.
+32,Earlier spring,depiction,31,12307-12341,PRO2_2_13,An empty place,"カノン and 零 sense that someone is missing, but cannot identify the person. A note survives. The current spring has yet to come."
+33,Return,report,"32,19",34232-34649,J_6_02,One year later,Konron says he was absent for about a year. The account matches Baragon’s dating at 14975–14978. No absolute year is needed.
+34,Return,depiction,33,34650-37170,J_6_03,A second salon,Takumi lives with Konron in a substitute setting. The dance and her account lead back to the creation of the diary. Compare 37289–37305.
+35,Return,depiction,34,37173-37381,J_6_14,The borrowed role ends,Konron restores the missing pages and admits replacing Nanno in the remembered relationship. He chooses to seek Nanno. The exact timing against her first four reading days is open.
+36,Opening frame,depiction,"17,32",1-892,PRO_1_02,Reading day 1,"Nanno’s apparent school routine, the tower and a falling book. The diary interrupts this frame. Her subjective age and the framing situation differ."
+37,Opening frame,depiction,36,893-1319,PRO_2_01,Reading day 2,Yesterday’s find now has more accessible pages. She follows the teacher episode. See 1013 and 1095.
+38,Opening frame,depiction,37,1320-2329,PRO_3_01,Reading day 3,She compares real acquaintances with the cast and explicitly observes that the diary lacks dates at 1665–1668.
+39,Opening frame,depiction,38,2330-2942,PRO_4_01,Reading day 4,"The diary includes 美衣, but people do not recognize the boy. The accessible pages stop."
+40,Opening frame,depiction,39,2943-4084,PRO_5_01,Reading day 5,The group investigates. The boy calls himself Jabberwock in the diary. Konron warns Nanno at the tower. Compare 37383–37388.
+41,Opening frame,cross-view,"35,40",4085-4297,PRO_5_04,The first window meeting,Baragon introduces himself. Takumi’s side at 37416–37443 reveals the elderly woman. Lines 4092–4107 repeat at 37428–37443.
+42,April frame,depiction,41,12342-12660,A_1_01,April 13 · Search begins,"Nanno wakes after the dragon encounter. A_99_01 frames the first selection. Dates here label the menu day, not the diary’s internal date."
+43,April frame,depiction,42,12661-12912,A_2_01,April 14 · Returning stories,A_99_02 explains the role of a reader. A selected diary and Cinderella I follow.
+44,April frame,depiction,43,12913-13379,A_3_01,April 15 · A rewritten account,The embedded story explores an altered relationship. Nanno asks about the cost of rejecting reality. It supplies no fixed date for the embedded couple.
+45,April frame,depiction,44,13380-13709,A_4_01,April 16 · The desert test,Konron challenges the reader to choose what counts as reality. Nanno experiences a desert. A selection precedes Cinderella II.
+46,April frame,depiction,45,13710-13849,A_5_01,April 17 · The search resumes,A_99_05 asks what Baragon knows. The dragon’s account remains partial.
+47,April frame,depiction,46,13850-13923,A_6_01,April 18 · Repetition,In the associated A_99_06 exchange Nanno describes the recurring encounters and losses. Cinderella III follows the selection.
+48,April frame,depiction,47,13924-14167,A_7_01,April 19 · Inscription,"Nanno reads the promise to collect Alices. On a replay a memory can interrupt this visit and, if it completes the mask, bypass the rest."
+49,April frame,depiction,48,14168-14311,A_8_01,April 20 · Last comparisons,The group compares accounts. The second 零 block and Cinderella IV are scheduled after A_99_08.
+50,April frame,depiction,49,14456-14799,A_9_01,April 21 · Pool and letters,The previous night’s double reading is confirmed at 14462–14463. Private letters separate the recipients’ information.
+51,April frame,depiction,50,14800-14921,A_9_01,The rupture and admission,An outburst shatters Nanno’s assumed age. The location shifts to the ward. She does not yet recover the shared life.
+52,April frame,report,50,28475-29009,J_2_01,Midnight at the tower,"After the pool, 零 meets Takumi, remembers him and hears whom he chose. The ward is mentioned at 28981. The meeting’s onset versus the collapse is not tightly dated."
+53,April frame,cross-view,"51,52",14922-14981,A_9_01,A second window meeting,"The hospital scene at 29010–29026 retells the visit from Takumi’s side. Nanno receives a prior diary, the J_6 sequence, which mostly predates this reading."
+54,April frame,depiction,53,14982-15008,A_9_02,Reading today’s account,She knows she forgot. Baragon offers a newly written account of the clock-tower meeting. Its contents are earlier than this act of reading.
+55,First close,depiction,54,38798-38818,ED_1_01,Recovery,Nanno reports that she remembers. The long retrospective which follows on screen belongs to shared life and the reset.
+56,First close,depiction,55,39273-39361,ED_1_01,Recognition and goodbyes,She asks whether Baragon is Takumi and learns the two present-day students’ own names.
+57,First close,depiction,56,39362-39510,ED_1_01,The last story,She revisits her fear of the difference in aging. Takumi’s gathering and the sea passage at 40188–40193 lead into the closing external view.
+58,First close,open,57,39511-39515,ED_1_01,An outside view,The nurses describe two sleepers and use a family label. The passage alone does not settle death or biological kinship.
+59,Outside,report,57,39917-39946,ED_3_04,After the king finishes,Konron admits planting clues. アリス continues rereading. The dialogue presupposes a completed ending. Its exact relation to the return from the oasis is unresolved.
+60,Outside,depiction,57,39516-39644,ED_2_01,The remaining cry,Jabberwock leaves the oasis and discusses a still-active reader with 零. ED_2 reopens the apparently closed account.
+61,Outside,depiction,60,39676-39772,ED_2_01,The edited name,The document for 周防 and the nickname prompt a theory of editing. The narrator must search the diary from the reader’s side.
+62,Outside,inference,"59,61",39947-40053,ED_4_01,Recovery of the queen,"After assembling the hidden scenes, he names the reader as his queen. He distinguishes her from 南乃ありす."
+63,Outside,depiction,62,40054-40109,ED_4_01,Confrontation,Konron challenges the queen about both memory losses. The queen describes inhabiting the lovers. The king defends their separate agency.
+64,Outside,open,63,40110-40187,ED_4_01,The gears,The eternal tower returns as the image of two gears. A final voice at 40194–40203 invites the listener to narrate. Its exact time is left open.
